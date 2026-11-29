@@ -1,0 +1,10 @@
+{
+  "pca_threshold": 0.5071015357971191,
+  "ae_threshold": 0.48588281869888306,
+  "specificity": 0.95,
+  "pca_patterns": 512,
+  "ae_seed_kept": 0,
+  "ae_seeds_trained": 5,
+  "ae_mean_auroc": 0.703,
+  "ae_sd_auroc": 0.003
+}
