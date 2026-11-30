@@ -1,7 +1,7 @@
 # ECG Anomaly Detection Explorer
 
 **Author:** Cassidy Anderson  
-**Presentation:** Video attached on Canvas as .mp4
+**Presentation:** Video attached on Canvas as .mp4 and at [Github Link](https://github.com/ceanderson7/ds4bio_assignments/blob/main/final%20project/ds4bio_final.mp4)
 
 ## Project Overview
 
