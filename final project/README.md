@@ -1,7 +1,7 @@
 # ECG Anomaly Detection Explorer
 
 **Author:** Cassidy Anderson  
-**Presentation:** [Project video](presentation.mp4)
+**Presentation:** Video attached on Canvas as .mp4
 
 ## Project Overview
 
