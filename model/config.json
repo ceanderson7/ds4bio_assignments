@@ -1,0 +1,32 @@
+{
+  "n_train": 7243,
+  "n_val": 2105,
+  "n_test": 2107,
+  "epochs": 30,
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "best_seed": 0,
+  "failed_seeds": [],
+  "pca_components": 512,
+  "ae_threshold": 0.48588284850120544,
+  "pca_threshold": 0.5071015357971191,
+  "specificity_target": 0.95,
+  "test_auroc": {
+    "ae_saved_seed": 0.7033,
+    "ae_mean_over_seeds": 0.7035,
+    "ae_sd_over_seeds": 0.0034,
+    "pca": 0.7402
+  },
+  "ae_test_auroc_by_seed": {
+    "0": 0.7033,
+    "1": 0.7014,
+    "2": 0.7092,
+    "3": 0.7004,
+    "4": 0.7031
+  }
+}
